@@ -25,7 +25,7 @@ def home():
     </head>
     <body style="font-family:Arial; margin:40px">
 
-        <h1>Student Task Tracker Version 2</h1>
+        <h1>Student Task Tracker Version 3</h1>
         <p>Welcome to my Student Task Tracker!</p>
 
         <form method="post">
